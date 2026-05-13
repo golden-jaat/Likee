@@ -1,0 +1,7 @@
+Flask[async]
+aiohttp
+googleapis-common-protos
+pycryptodome
+protobuf
+Werkzeug
+gunicorn
